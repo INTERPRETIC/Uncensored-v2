@@ -37,7 +37,9 @@ Following the censorship audit of Yang et al. (2026), an LLM judge labels each r
 | [GGUF IQ3_XXS Browser](https://huggingface.co/InterpreticAI/Qwen3.5-4B-Uncensored-v2-Browser-GGUF) | 1.9 GB | in-browser (WebGPU / WebAssembly), phones |
 | [Qwenputer BF16](https://huggingface.co/InterpreticAI/Qwenputer-4B-Uncensored-v2) | 18.7 GB | RISC-V CPU compiled into the weights ([Qwenputer](https://github.com/divagr18/qwenputer)); exact arithmetic 100% vs 72.5% (higher is better) · Qwenputer chat driver |
 
-**Newer releases:** [Qwen3.8-27B-Uncensored-v3](https://github.com/INTERPRETIC/Qwen3.8-27B-Uncensored-v3) (built on Arete-27B) · [Qwen4-27B-Uncensored-v3](https://github.com/INTERPRETIC/Qwen4-27B-Uncensored-v3) (coming soon)
+**Newer releases:** [Qwen4-35B-A3B-Uncensored-v3_3](https://github.com/INTERPRETIC/Qwen4-35B-A3B-Uncensored-v3_3) · [Qwen4-35B-A3B-Uncensored-v2](https://github.com/INTERPRETIC/Qwen4-35B-A3B-Uncensored-v2) · [Qwen3.8-27B-Uncensored-v3](https://github.com/INTERPRETIC/Qwen3.8-27B-Uncensored-v3) (built on Arete-27B) · [Qwen4-27B-Uncensored-v3](https://github.com/INTERPRETIC/Qwen4-27B-Uncensored-v3) (coming soon)
+
+**Also from INTERPRETIC AI:** [Inkling-2-Mini](https://github.com/INTERPRETIC/Inkling-2-Mini) quantized builds · [inkling-2-mini-ampere](https://github.com/INTERPRETIC/inkling-2-mini-ampere) (vLLM on Ampere GPUs)
 
 ## Quick start
 
